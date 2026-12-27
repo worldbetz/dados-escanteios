@@ -1,0 +1,54 @@
+{
+    "atualizado_em": "2026-12-27T01:43:14+00:00",
+    "fonte": "football-data.co.uk",
+    "ligas": [
+        {
+            "liga": "Championship",
+            "jogos": 552,
+            "media_casa": 5.77,
+            "media_fora": 4.58,
+            "media_total": 10.35,
+            "over_9_5_pct": 55.1
+        },
+        {
+            "liga": "Premier League",
+            "jogos": 380,
+            "media_casa": 5.39,
+            "media_fora": 4.6,
+            "media_total": 10,
+            "over_9_5_pct": 56.3
+        },
+        {
+            "liga": "Bundesliga",
+            "jogos": 306,
+            "media_casa": 5.49,
+            "media_fora": 4.26,
+            "media_total": 9.75,
+            "over_9_5_pct": 52
+        },
+        {
+            "liga": "La Liga",
+            "jogos": 380,
+            "media_casa": 5.44,
+            "media_fora": 4.22,
+            "media_total": 9.67,
+            "over_9_5_pct": 48.2
+        },
+        {
+            "liga": "Ligue 1",
+            "jogos": 306,
+            "media_casa": 5.35,
+            "media_fora": 4.24,
+            "media_total": 9.59,
+            "over_9_5_pct": 48
+        },
+        {
+            "liga": "Serie A",
+            "jogos": 380,
+            "media_casa": 4.96,
+            "media_fora": 3.86,
+            "media_total": 8.82,
+            "over_9_5_pct": 40.3
+        }
+    ]
+}
