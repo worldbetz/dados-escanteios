@@ -5,11 +5,12 @@ on:
     - cron: '0 10 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -18,16 +19,20 @@ jobs:
         with:
           php-version: '8.2'
 
-      - name: Gerar JSON
-        run: php gerar_escanteios.php
+      - name: Gerar JSONs
+        run: |
+          php gerar_escanteios.php
+          php gerar_medias_ligas.php || true
 
       - name: Salvar no repositório
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add escanteios.json
+          [ -f medias_ligas.json ] && git add medias_ligas.json
           git diff --staged --quiet && exit 0
-          git commit -m "Atualiza escanteios.json"
+
+          git commit -m "Atualiza escanteios.json e medias_ligas.json"
           git pull --rebase --autostash origin main || true
           git push origin main
-
