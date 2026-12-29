@@ -1,30 +1,30 @@
 {
-    "atualizado_em": "2026-12-28T10:40:24+00:00",
+    "atualizado_em": "2026-12-29T10:38:26+00:00",
     "janela_jogos": 8,
     "alta_tendencia": [
         {
             "liga": "Championship",
             "time": "Cardiff",
             "jogos": 8,
-            "media_total_escanteios": 13.63
-        },
-        {
-            "liga": "Championship",
-            "time": "Preston",
-            "jogos": 8,
-            "media_total_escanteios": 13.38
+            "media_total_escanteios": 14.25
         },
         {
             "liga": "Championship",
             "time": "Southampton",
             "jogos": 8,
-            "media_total_escanteios": 13.38
+            "media_total_escanteios": 13.13
         },
         {
             "liga": "La Liga",
             "time": "Sociedad",
             "jogos": 8,
             "media_total_escanteios": 13.13
+        },
+        {
+            "liga": "Championship",
+            "time": "Preston",
+            "jogos": 8,
+            "media_total_escanteios": 12.88
         },
         {
             "liga": "La Liga",
@@ -39,12 +39,6 @@
             "media_total_escanteios": 12.88
         },
         {
-            "liga": "Premier League",
-            "time": "Liverpool",
-            "jogos": 8,
-            "media_total_escanteios": 12.75
-        },
-        {
             "liga": "La Liga",
             "time": "Santander",
             "jogos": 8,
@@ -57,8 +51,14 @@
             "media_total_escanteios": 12.75
         },
         {
-            "liga": "Bundesliga",
-            "time": "Ein Frankfurt",
+            "liga": "Premier League",
+            "time": "Liverpool",
+            "jogos": 8,
+            "media_total_escanteios": 12.63
+        },
+        {
+            "liga": "Championship",
+            "time": "Millwall",
             "jogos": 8,
             "media_total_escanteios": 12.63
         }
@@ -71,16 +71,16 @@
             "media_total_escanteios": 6.63
         },
         {
-            "liga": "Premier League",
-            "time": "Nott'm Forest",
-            "jogos": 8,
-            "media_total_escanteios": 7.63
-        },
-        {
             "liga": "La Liga",
             "time": "Sevilla",
             "jogos": 8,
             "media_total_escanteios": 7.75
+        },
+        {
+            "liga": "Premier League",
+            "time": "Nott'm Forest",
+            "jogos": 8,
+            "media_total_escanteios": 7.88
         },
         {
             "liga": "Ligue 1",
@@ -107,6 +107,12 @@
             "media_total_escanteios": 8.25
         },
         {
+            "liga": "Premier League",
+            "time": "Chelsea",
+            "jogos": 8,
+            "media_total_escanteios": 8.38
+        },
+        {
             "liga": "Bundesliga",
             "time": "Freiburg",
             "jogos": 8,
@@ -117,17 +123,11 @@
             "time": "Augsburg",
             "jogos": 8,
             "media_total_escanteios": 8.38
-        },
-        {
-            "liga": "Ligue 1",
-            "time": "Brest",
-            "jogos": 8,
-            "media_total_escanteios": 8.38
         }
     ],
     "diagnostico": {
-        "Premier League": "ok (160 jogos)",
-        "Championship": "ok (264 jogos)",
+        "Premier League": "ok (170 jogos)",
+        "Championship": "ok (276 jogos)",
         "La Liga": "ok (172 jogos)",
         "Serie A": "ok (160 jogos)",
         "Bundesliga": "ok (126 jogos)",
